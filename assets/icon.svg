@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="_レイヤー_1" xmlns="http://www.w3.org/2000/svg" version="1.1" viewBox="0 0 1000 1000">
+  <!-- Generator: Adobe Illustrator 30.8.2, SVG Export Plug-In . SVG Version: 2.1.4 Build 7)  -->
+  <defs>
+    <style>
+      .st0 {
+        fill: none;
+        stroke: #223be0;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+        stroke-width: 96px;
+      }
+
+      .st1 {
+        fill: #00c896;
+      }
+    </style>
+  </defs>
+  <path class="st0" d="M690,302c-37.87-104.94-153.64-159.3-258.58-121.43-80.56,29.07-134.03,105.79-133.42,191.43,0,73,47,133,107,193l57,57"/>
+  <path class="st0" d="M310,698c37.87,104.94,153.64,159.3,258.58,121.43,80.56-29.07,134.03-105.79,133.42-191.43,0-73-47-133-107-193l-57-57"/>
+  <circle class="st1" cx="500" cy="500" r="40"/>
+</svg>
