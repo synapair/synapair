@@ -1,3 +1,5 @@
+![Banner](./assets/banner.svg)
+
 # Synapair
 
 Minimal developer tools for Cloudflare (Workers, Pages, R2, D1, KV) and static sites.
