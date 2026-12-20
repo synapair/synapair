@@ -14,5 +14,5 @@ Minimal developer tools for Cloudflare (Workers, Pages, R2, D1, KV) and static s
 
 - Website: [synapair.com](https://synapair.com)
 - X: [@synapair](https://x.com/synapair)
-- Bluesky: [@synapair](https://bsky.app/profile/synapair.bsky.social)
+- Bluesky: [@synapair](https://bsky.app/profile/synapair.com)
 - Contact: contact@synapair.com
